@@ -20,12 +20,13 @@
 #ge-winter-layer .ge-w-flake{position:absolute;top:-22px;left:var(--x);color:#edfaff;font:700 var(--size)/1 system-ui,sans-serif;text-shadow:0 0 2px #448bc7,0 0 4px #9ac8e9;opacity:var(--opacity);will-change:transform;animation:ge-w-fall var(--duration) linear var(--delay) infinite}
 #ge-winter-layer .ge-w-dot{height:var(--size);width:var(--size);background:#f7fdff;border-radius:50%;box-shadow:0 0 4px #77aee1}
 #ge-winter-layer .ge-w-mascot{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:50%;width:var(--mascot-width);transform:translateX(-50%);filter:drop-shadow(0 2px 3px #1b4d6b40)}
-#ge-winter-layer .ge-w-mascot svg{display:block;width:100%;height:auto;overflow:visible}
-#ge-winter-layer .ge-w-orbit{transform-origin:50% 48%;animation:ge-w-orbit 8s linear infinite}
-#ge-winter-layer .ge-w-wave{transform-origin:69% 48%;animation:ge-w-wave 3.2s ease-in-out infinite}
+#ge-winter-layer .ge-w-mascot svg{display:block;width:100%;height:auto;overflow:visible;transform-origin:50% 92%;animation:ge-w-mascot-play 4.8s ease-in-out infinite;will-change:transform}
+#ge-winter-layer .ge-w-orbit{transform-box:view-box;transform-origin:50% 48%;animation:ge-w-orbit 5s linear infinite}
+#ge-winter-layer .ge-w-wave{transform-box:view-box;transform-origin:66% 48%;animation:ge-w-wave 1.7s ease-in-out infinite}
 @keyframes ge-w-fall{0%{transform:translate3d(0,-12px,0) rotate(0deg)}35%{transform:translate3d(var(--drift),36vh,0) rotate(100deg)}70%{transform:translate3d(calc(var(--drift)*-.6),74vh,0) rotate(210deg)}100%{transform:translate3d(0,calc(100vh + 42px),0) rotate(360deg)}}
+@keyframes ge-w-mascot-play{0%,100%{transform:translate(0,0) rotate(-4deg)}25%{transform:translate(5px,-10px) rotate(7deg)}50%{transform:translate(0,-19px) rotate(-3deg)}75%{transform:translate(-5px,-7px) rotate(-9deg)}}
 @keyframes ge-w-orbit{to{transform:rotate(360deg)}}
-@keyframes ge-w-wave{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(17deg)}}
+@keyframes ge-w-wave{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(28deg)}}
 #ge-winter-layer.ge-w-paused *{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){#ge-winter-layer{display:none!important}}
 @media print{#ge-winter-layer{display:none!important}}
